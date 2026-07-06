@@ -1,0 +1,18 @@
+build/
+
+# CMake and Visual Studio local outputs
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vs/
+
+# Binaries and debug symbols
+*.exe
+*.dll
+*.pdb
+*.obj
+*.ilk
